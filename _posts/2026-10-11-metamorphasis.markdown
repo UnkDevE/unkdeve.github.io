@@ -68,3 +68,36 @@ so I made a woodcut of that moment
 quite messy but gives the effect, if I was to do this again I would have focused upon clearing more delicately
 
 There are a lot of disperate ideas here so I'm thinking on how to synthesize a few for the formulative assessment which is on 2nd of November!
+
+# Coventry Trip
+as a school trip we went to Coventry to visit multiple galleries the themes included immigration, classism, and environmentalism
+![a sculpture of a centaur that was in one of the galleries we went to](/assets/images/METAMORPHOSIS/DSCF0256.JPG)
+I am linking this to my knight that I drew in ink, people have taken a liking to his caricature
+![quick drawing of knight speeding through, rendered sloppily in ink](/assets/images/METAMORPHOSIS/DSCF0119.JPG)
+this was to garner inspiration for our own work, I have taken photos of the things I liked and disliked the most
+![a beautiful oil painting around environmentalism](/assets/images/METAMORPHOSIS/DSCF0224.JPG)
+this highly detailed oil painting subtly makes a point about plastics being dumped in the ocean 
+![painting of crowds and protests](/assets/images/METAMORPHOSIS/DSCF0206.JPG)
+the painting here uses negative space to create figures in the distance, this makes it look like there are thousands without painting each figure 
+![sculpture of sea creature as a vase](/assets/images/METAMORPHOSIS/DSCF0225.JPG)
+the vase looks unusable, the sea creature is not a vase however looks like it could be used as one, I like how the artist here deals with objectification and how we see use in the environment
+![my painting attempts to merge a portrait into a background](/assets/images/METAMORPHOSIS/didnotwork.jpg)
+it does not work however, as the portrait and canopy do not merge in a pleasing way to my eye.
+![I love this double effect of looking like broken glass and a spiders web (Mohammed Sami - Vicious Circles)](/assets/images/METAMORPHOSIS/DSCF0230.JPG)
+A spiders web breaks the glass of the sultry sky, spiders relating to destiny and the mirror of the glass as a metaphor for reflection, breaking through towards action. Metamorphosis for me is to create two and merge to one, two meanings one method.
+>The Iraqi-born, London-based artist is further drawn to the conceptual strategies found in modern Arabic poetry, viewing this history as a site of transgression and as a language coded with complex metaphor developed to evade state, religious and social censorship. That a word might carry hidden meanings within it, slipping beyond its apparent definitions to reach another, forms part of Sami’s approach to making a work – where a poet ‘deliberately presents the close meaning to mislead the listener, while secretly intending the far meaning’. [source](https://www.modernart.net/en/exhibitions/samim-2026)
+
+### Formative critique
+On track need to add calligraphic detail to more nebulous paintings.
+Need more structure in what I'm doing and how I'm merging between subject and object.
+
+# A print of the ideal image 
+using harder wood, one of the prints came out with a pleasing double to the eye, originally trees were spindle like however with leaves added they look more fleshed out, I like the movement and direction of this print, it feels like the leaves are swaying with the wind
+![scanned print](/assets/images/METAMORPHOSIS/D0027-R2026_11_060001-OF-S0001-H18.jpg) 
+The exploration of perception in this is what I want, to have something that has a subtle detail that changes the painting or image completely like magic or witchcraft! That is the most interesting part of metamorphosis for me.
+
+
+
+
+
+
