@@ -95,9 +95,17 @@ Need more structure in what I'm doing and how I'm merging between subject and ob
 using harder wood, one of the prints came out with a pleasing double to the eye, originally trees were spindle like however with leaves added they look more fleshed out, I like the movement and direction of this print, it feels like the leaves are swaying with the wind
 ![scanned print](/assets/images/METAMORPHOSIS/D0027-R2026_11_060001-OF-S0001-H18.jpg) 
 The exploration of perception in this is what I want, to have something that has a subtle detail that changes the painting or image completely like magic or witchcraft! That is the most interesting part of metamorphosis for me.
+# Working on the painting with critique in mind
+![here is first attempt at creating calligraphic marks with brush in watercolour](/assets/images/METAMORPHOSIS/20261113.jpg)
+here the person is more visible than in print, working on it further I've decided to go more autumnal themed for the colour palette alongside that I also tried using dry into wet detail before adding a wash.
+![this is an test of the technique, upon stretched paper that we learnt how to stretch during workshop, had some lovely granulating qualities however got lost in further washes.](/assets/images/METAMORPHOSIS/DSCF0321.JPG)
+I liked the detail of the branches, however it was to faint to the eye, I thought of going over or waiting a day so I could paint dry in wet. Currently I dislike the acid yellow and blue figure for it is jarring to said image and impacts my message. 
 
+In conceptual land, I'm still working with the image as a threshold of abstraction where the artwork is upon the boundary of being an abstract painting, or a figurative painting with said meaning of someone going through a tunnel of trees
 
+![this is much more autumn like, with more deciduous trees](/assets/images/METAMORPHOSIS/cropped.jpg)
+this was solely painted wet in wet not letting the paint dry as I made the marks whilst still moist
+it has an interesting ethereal quality to it that I enjoy, I was thinking of adding further detail to this image however I do not want to spoil what good work I have made so I moved on.
 
-
-
-
+![full imperial watercolour painting](/assets/images/METAMORPHOSIS/20261126_121641.jpg)
+this unfinished, large watercolour painting is, my experimentation of using both greens and oranges from the first calligraphic attempt and the image above, I've found larger watercolours have more chance for detail and movement in the artwork, people have really enjoyed the drips in this artwork and I'm unsure whether to include that into the next piece.
