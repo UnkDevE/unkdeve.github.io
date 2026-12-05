@@ -109,3 +109,32 @@ it has an interesting ethereal quality to it that I enjoy, I was thinking of add
 
 ![full imperial watercolour painting](/assets/images/METAMORPHOSIS/20261126_121641.jpg)
 this unfinished, large watercolour painting is, my experimentation of using both greens and oranges from the first calligraphic attempt and the image above, I've found larger watercolours have more chance for detail and movement in the artwork, people have really enjoyed the drips in this artwork and I'm unsure whether to include that into the next piece.
+
+# Artist research bananza
+After a tutorial, I was given artists to research, here are selected images, that I like and want to synthesize into my practice.
+
+![medusa tree](/assets/images/METAMORPHOSIS/DA_UW__027-600x905-medusatree.jpg)
+
+Staring off with David Ansten his paintings on trees interest me because of the Celtic knotwork like branches, also are starting to look like hands, this gives me ideas of winding and interleaving of branches in future artwork.
+
+![Paula Rego - Sleeping](/assets/images/METAMORPHOSIS/paularego.png)
+I love the worms eye perspective in this with foreshortening! It also has similar diagonals in the tree and reading of my paintings.
+
+![Stewart Helm - fingerprint of a flower](/assets/images/METAMORPHOSIS/stewarthelm.jpg)
+I like the detail in this, it feels printed, but looks like a brio drawing, the line work is incredible and the directions of the lines following and generating the form is something that I might steal, this is a good insperation.
+
+![Helen Frankenthaler](/assets/images/METAMORPHOSIS/Screenshot 2026-12-02 at 15-21-46 Helen Frankenthaler The Moment and the Distance West 21st Street New York April 30–July 2 2026 Gagosian.png)
+This oils on unprimed canvas has very watercolour and eastern ink painting qualities, especially in the blue painted section, I really enjoy the large shapes that are incredibly organic, however I think the artwork does not symbolize anything as an image, this I am ambivalent about as I prefer an image to read like a journey, instead of a flat modernist picture.
+
+![Victor Pasmore - Space Life and Time](/assets/images/METAMORPHOSIS/Space-Life-and-Time-Victor-Pasmore.jpeg)
+This has a journey now and similar blotchiness of the last image, like a maze, this has more of a story to it but is still abstract which is something I like not sure about the usage of white here, could be a different colour and work well.
+
+![Louis Gottleib - Instagram](/assets/images/METAMORPHOSIS/Screenshot 2026-12-02 at 15-20-10 Instagram.png)
+Like the translucency of her watercolours here, must have been done mostly in wet and wet, very creepy with narrative of image, but abstract I wonder how I can replicate the emotion with abstraction in my work.
+
+![Ivon Hitchens](/assets/images/METAMORPHOSIS/ivonhitchens.png)
+Ivon Hithcens depicts the wind with hurried, dry, and thin brushmarks, this autumn scene feels alive, and I enjoy the house on the bottom right hand corner of the painting, alongside the river cutting through the middle it gives the painting an anchor for movement without the image being lost.
+
+![Nancy Spero](/assets/images/METAMORPHOSIS/NancySpero.png)
+Nancy Spero uses watercolours and text to create feminist art with a voice against injustice, as a calligrapher I'm interested in her use of text in her work and how she includes it with other imagery to create a cohesive works.
+
