@@ -138,3 +138,15 @@ Ivon Hithcens depicts the wind with hurried, dry, and thin brushmarks, this autu
 ![Nancy Spero](/assets/images/METAMORPHOSIS/NancySpero.png)
 Nancy Spero uses watercolours and text to create feminist art with a voice against injustice, as a calligrapher I'm interested in her use of text in her work and how she includes it with other imagery to create a cohesive works.
 
+# The big print.
+Now for the work, I have moved towards printmaking as it slows me down considerably in working, each cut has to be methodical instead of the geustural movements of watercolour.
+![large print between A3 and A4 woodcut](/assets/images/METAMORPHOSIS/Color00010006.jpg)
+
+This mixes to me the fingerprints of the flowers directional lines and negative space alongside the colours of autumn gives real movement to the print.
+
+![colour print](/assets/images/METAMORPHOSIS/DSCF0360-3.jpg)
+Overall I love the palette and vibrancy of colours, a clearer print could be achieved with future processes, including creating a damp paper pack for printmaking usages.
+
+### Another attempt at watercolour painting 
+![leaf marks are now much more distinct](/assets/images/METAMORPHOSIS/DSCF0374.jpg)
+Here leaf marks and branches are much more distinct but lack depth as they do not get smaller in the roots in the distance. I enjoyed the mark making of the image, however it is still lacking for a painting as it looks a little flat.

@@ -1,3 +1,3 @@
 #!/bin/bash
-find . -name '*.jpg' -execdir mogrify -format jpg -resize 2160x -quality 92 "*.jpg" {} +
+find . -name '*.jpg' -execdir mogrify -format jpg -resize 1920x -quality 92 "*.jpg" {} +
 
